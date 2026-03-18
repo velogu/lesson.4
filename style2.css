@@ -1,0 +1,9 @@
+body {
+    background-image: url(./images/background.jpg);
+    font-family: 'StratosSkyeng', sans-serif;
+}
+
+div {
+    height: 100vh;
+    background-image: url(./images/goose.jpeg);
+}

@@ -1,0 +1,55 @@
+ @import url('fonts/main_font.css');
+
+ * {
+     /* Сбрасывание стандартных стилей и добавление шрифтов */
+     margin: 0;
+     font-family: 'StratosSkyeng', sans-serif;
+ }
+
+ .content {
+     /* Эти два свойства нужны чтобы фон подстраивался на весь экран */
+     background-size: cover;
+     min-height: 100vh;
+     /* Пиши свой код ниже */
+
+ }
+
+
+ /* Класс для расположения элементов в 1 ряд */
+ .in-one-line {
+     display: flex;
+     /* Отступ между элементами */
+     gap: 32px;
+ }
+
+ /* Класс для центрирования страницы */
+ .center {
+     padding-left: calc(50% - 500px);
+     padding-right: calc(50% - 500px);
+ }
+
+ body {
+     text-align: center;
+     align-content: center;
+ }
+
+ h1 {
+     font-size: 40px;
+ }
+
+ p {
+     margin-top: 50px;
+ }
+
+ div {
+     width: 700px;
+     margin-top: 50px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ a {
+     font-size: 25px;
+     margin-top: 20px;
+     display: block;
+ }
